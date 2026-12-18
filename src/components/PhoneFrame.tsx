@@ -21,10 +21,7 @@ export const PhoneFrame = ({
       <div className="mx-auto grid max-w-6xl gap-6 lg:grid-cols-[1fr_420px]">
         <div className="hidden rounded-[40px] bg-field p-10 lg:flex lg:flex-col lg:justify-between">
           <div>
-            <div className="inline-flex rounded-full border border-emerald-200 bg-white/70 px-4 py-2 text-sm font-semibold text-brand-green">
-              Build@HUB Hackathon 2026
-            </div>
-            <h1 className="mt-6 max-w-xl text-5xl font-bold leading-tight text-brand-dark">
+            <h1 className="max-w-xl text-5xl font-bold leading-tight text-brand-dark">
               AgriTrust
             </h1>
             <p className="mt-4 max-w-xl text-lg text-brand-ink/80">
